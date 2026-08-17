@@ -1,3 +1,5 @@
+
+
 # HiddenDisplay
 
 Công cụ hỗ trợ VALORANT cho Windows: inject mod máu, xóa logo VNG, True Stretch (kéo giãn độ phân giải tùy chỉnh), tối ưu FPS và preset đồ họa thấp.
@@ -147,3 +149,4 @@ Giảm thiểu: emergency cleanup khi HD đóng, daemon thread tự thoát sạc
 - **Đừng force-kill HD giữa game** — sẽ bỏ qua cleanup watcher. Dùng nút Quit ở tray menu thay vì Task Manager.
 - **True Stretch yêu cầu NVIDIA GPU** — AMD/Intel chưa được hỗ trợ (registry scaling khác).
 - **Độ phân giải không có trong NVIDIA CP** — app sẽ mở NVIDIA Control Panel kèm popup hướng dẫn 9 bước tạo custom resolution.
+- **Chỉ chạy một instance duy nhất** — nếu mở app lần hai, sẽ báo `HiddenDisplay is already running in the tray.`
